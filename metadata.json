@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Manajemen Sekolah",
+  "description": "Aplikasi manajemen sekolah komprehensif dengan fitur Dashboard, Data Master (Guru, Karyawan, Murid), Tabungan Murid (Setor/Tarik), Keuangan (Pemasukan, Pengeluaran, Saldo), dan Laporan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
